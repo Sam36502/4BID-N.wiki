@@ -5,7 +5,7 @@ split into pages for readability
 
 ## Index
  - [[Basic Usage]]
- - [[CPU Instructions]
+ - [[CPU Instructions]]
  - [[F-Page Addresses]]
  - [[System Options]]
  - [[File Formats]]
