@@ -33,6 +33,14 @@ Directional Pad (D-Pad)
 | 4s    | 0X00  | Up    |
 | 8s    | X000  | Down  |
 
+Buttons
+| Place | Digit | Key      |
+|-------|-------|----------|
+| 1s    | 000X  | A-Button |
+| 2s    | 00X0  | B-Button |
+| 4s    | 0X00  | X-Button |
+| 8s    | X000  | Y-Button |
+
 ### Screen Control
 The X & Y position variables select a position on the screen which can then be read or written
 from/to the Pixel Value memory address.
